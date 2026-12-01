@@ -1,6 +1,8 @@
 # 💎 Project Crystal
 
 ### Even the fallen deserve a chance to rise.
+## Even if that rise is to persue bigger and better things
+# find us over in Project Kousaka, where weebish tendencies can thrive
 
 *We are the Crystal Gems. And we're here to save your phone.*
 
